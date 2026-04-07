@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/* Local Fonts AgeoTrial */
+/* Thin - 100 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Light - 300 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Regular - 400 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Medium - 500 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* SemiBold - 600 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold - 700 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ExtraBold - 800 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Heavy - 900 */
+@font-face {
+  font-family: 'AgeoTrial';
+  src: url('./assets/fonts/ageo/AgeoTrial-Heavy.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@theme {
+  --font-ageo: "AgeoTrial", sans-serif;
+
+  /* Colors */
+  --color-heading-dark: #0B1B35;
+  --color-heading: #1E0E62;
+  --color-main-text: #5F6064;
+  --color-text-dark: #151439;
+  --color-grey-light: #8A898E;
+  --color-bg-light: #F1F1F1;
+
+  --color-secondary: #4F46E5;
+  --color-accent-orange: #FEBB43;
+  --color-accent-light: #FFA943;
+
+}
